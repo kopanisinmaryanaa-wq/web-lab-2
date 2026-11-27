@@ -1,0 +1,102 @@
+/* Box Model: padding і border входять у ширину та висоту елемента */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+
+header {
+    background-color: #1e293b;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #e2e8f0;
+    margin-top: 40px;
+}
+
+/* --- Селектор ID --- */
+#about {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    flex-basis: 100%; /* "Про себе" займає всю ширину рядка */
+}
+
+/* --- Селектор класу --- */
+.special-note {
+    border-left: 4px solid #3b82f6;
+    padding-left: 10px;
+}
+
+/* --- Селектор атрибута --- */
+a[target="_blank"] {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* --- Псевдокласи (мінімум два) --- */
+a:hover {
+    color: #dc2626;
+    text-decoration: underline;
+}
+
+article h3:active {
+    color: #16a34a;
+}
+
+/* --- Макет на Flexbox: на широких екранах секції в дві колонки --- */
+main {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+main > section {
+    flex: 1 1 calc(50% - 10px); /* дві колонки з урахуванням gap */
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Медіазапит для вузьких екранів: змінює макет на одну колонку --- */
+@media (max-width: 600px) {
+    body {
+        background-color: #ffffff;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    main {
+        flex-direction: column; /* було row: тепер секції йдуть одна під одною */
+        flex-wrap: nowrap;
+        gap: 12px;
+        margin: 15px auto;
+        padding: 0 12px;
+    }
+
+    main > section,
+    #about {
+        flex: 0 0 auto;
+        padding: 15px;
+    }
+}
