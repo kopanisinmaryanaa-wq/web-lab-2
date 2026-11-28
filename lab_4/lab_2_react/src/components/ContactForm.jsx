@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 
 const MODAL_DELAY_MS = 60000 // 1 хвилина
 const CLOSED_KEY = 'feedbackClosed'
-const FORM_ACTION = 'https://formspree.io/f/ВАШ_ЕНДПОЙНТ'
+const FORM_ACTION = 'https://formspree.io/f/xyewajqj'
 
 function ContactForm() {
   const [isOpen, setIsOpen] = useState(false)
