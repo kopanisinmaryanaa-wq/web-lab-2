@@ -1,0 +1,77 @@
+:root {
+  --bg: #ffffff;
+  --text: #1f2933;
+  --card: #f3f5f8;
+  --accent: #1d4ed8;
+  --border: #cbd2d9;
+}
+
+body.dark-mode {
+  --bg: #12161c;
+  --text: #e4e7eb;
+  --card: #1c222b;
+  --accent: #7aa2ff;
+  --border: #3e4756;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  transition: background 0.3s, color 0.3s;
+}
+
+header, main, footer { max-width: 900px; margin: 0 auto; padding: 16px 20px; }
+a { color: var(--accent); }
+
+nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 16px; padding: 0; align-items: center; }
+
+button {
+  font: inherit;
+  padding: 8px 16px;
+  color: var(--text);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover { border-color: var(--accent); }
+
+section { margin-bottom: 24px; }
+
+.review-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+}
+.review-card h3 { margin: 0 0 4px; font-size: 1rem; }
+.review-card .review-email { font-size: 0.85rem; opacity: 0.8; }
+
+footer { border-top: 1px solid var(--border); font-size: 0.85rem; }
+#storage-info { padding-left: 18px; word-break: break-word; }
+
+.modal[hidden] { display: none; }
+.modal {
+  position: fixed; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(0, 0, 0, 0.55);
+  padding: 16px; z-index: 100;
+}
+.modal-content {
+  width: 100%; max-width: 460px; max-height: 100%; overflow-y: auto;
+  background: var(--bg); color: var(--text);
+  border: 1px solid var(--border); border-radius: 10px; padding: 20px;
+}
+.modal-content label { display: block; margin-top: 12px; font-weight: bold; }
+.modal-content input, .modal-content textarea {
+  width: 100%; font: inherit; padding: 8px;
+  color: var(--text); background: var(--card);
+  border: 1px solid var(--border); border-radius: 6px;
+}
+.modal-actions { display: flex; gap: 12px; margin-top: 16px; }
