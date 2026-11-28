@@ -19,6 +19,24 @@ header {
     text-align: center;
 }
 
+header nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    padding: 0;
+    margin: 15px 0 0;
+}
+
+header a {
+    color: #93c5fd;
+}
+
+header a:hover {
+    color: #fca5a5;
+}
+
 footer {
     text-align: center;
     padding: 20px;

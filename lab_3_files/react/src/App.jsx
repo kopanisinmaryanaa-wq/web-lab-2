@@ -1,9 +1,10 @@
 import StatusBar from './components/StatusBar'
 import Header from './components/Header'
 import About from './components/About'
-import Skills from './components/Skills'
-import Experience from './components/Experience'
 import Education from './components/Education'
+import Experience from './components/Experience'
+import Skills from './components/Skills'
+import Contacts from './components/Contacts'
 import Footer from './components/Footer'
 
 export default function App() {
@@ -14,17 +15,20 @@ export default function App() {
 
         <div className="p-8 sm:p-10 space-y-8">
           <Header
-            name="Мар'яна Копанишин"
-            position="Cybersecurity Analyst / Information Security Specialist"
-            email="maryana@example.com"
-            github="https://github.com/kopanisinmaryanaa-wq"
+            name="Копанишин Мар'яна Романівна"
+            position="Студентка спеціальності «Кібербезпека»"
           />
 
           <main className="space-y-8">
             <About />
-            <Skills />
-            <Experience />
             <Education />
+            <Experience />
+            <Skills />
+            <Contacts
+              email="kopanisinmaryanaa@gmail.com"
+              github="https://github.com/kopanisinmaryanaa-wq"
+              city="Львів, Україна"
+            />
           </main>
 
           <Footer />

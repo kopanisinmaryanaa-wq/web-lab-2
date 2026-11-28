@@ -3,29 +3,35 @@ import ExperienceItem from './ExperienceItem'
 
 const projects = [
   {
-    title: 'Розробка документації КСЗІ для ISO/IEC 27001',
-    period: 'Березень 2026 — Травень 2026',
+    title: 'Утиліта хешування та перевірки паролів',
+    stack: 'Python, Git',
     description:
-      'Проведено оцінку ризиків та розроблено інвентаризацію інформаційних активів для комерційної системи.',
+      'Реалізація хешування паролів алгоритмом SHA-224 із сіллю та перевірки мінімальної довжини пароля.',
   },
   {
-    title: 'Аналіз мережевої топології в Cisco Packet Tracer',
-    period: 'Вересень 2026',
+    title: 'Вебзастосунок обліку часу опрацювання повідомлень',
+    stack: 'Python, FastAPI, SQLite',
     description:
-      'Налаштовано маршрутизацію, RADIUS-аутентифікацію та проаналізовано колізії пакетів у багатосегментній мережі.',
+      'REST API з шаром доступу до даних, схемами валідації та початковим наповненням бази.',
+  },
+  {
+    title: 'Реляційна база даних АЗС',
+    stack: 'MySQL',
+    description:
+      'Проєктування схеми, створення таблиць та SQL-запитів для предметної області «автозаправна станція».',
   },
 ]
 
 function Experience() {
   return (
     <section id="experience">
-      <SectionTitle>Досвід та проєкти</SectionTitle>
+      <SectionTitle>Досвід</SectionTitle>
       <div className="space-y-4">
         {projects.map((project) => (
           <ExperienceItem
             key={project.title}
             title={project.title}
-            period={project.period}
+            stack={project.stack}
             description={project.description}
           />
         ))}

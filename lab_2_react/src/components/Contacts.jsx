@@ -4,11 +4,11 @@ function Contacts() {
       <h2>Контакти</h2>
       <p>
         Електронна пошта:{' '}
-        <a href="mailto:example@email.com">example@email.com</a>
+        <a href="mailto:kopanisinmaryanaa@gmail.com">kopanisinmaryanaa@gmail.com</a>
       </p>
       <p>
         GitHub:{' '}
-        <a href="https://github.com/your-username">github.com/your-username</a>
+        <a href="https://github.com/kopanisinmaryanaa-wq">github.com/kopanisinmaryanaa-wq</a>
       </p>
       <p>Місто: Львів, Україна</p>
     </section>
