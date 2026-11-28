@@ -1,3 +1,4 @@
+import SectionTitle from './SectionTitle'
 import ExperienceItem from './ExperienceItem'
 
 const projects = [
@@ -24,15 +25,17 @@ const projects = [
 function Experience() {
   return (
     <section id="experience">
-      <h2>Досвід</h2>
-      {projects.map((project) => (
-        <ExperienceItem
-          key={project.title}
-          title={project.title}
-          stack={project.stack}
-          description={project.description}
-        />
-      ))}
+      <SectionTitle>Досвід</SectionTitle>
+      <div className="space-y-4">
+        {projects.map((project) => (
+          <ExperienceItem
+            key={project.title}
+            title={project.title}
+            stack={project.stack}
+            description={project.description}
+          />
+        ))}
+      </div>
     </section>
   )
 }

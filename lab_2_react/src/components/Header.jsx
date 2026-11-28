@@ -1,15 +1,30 @@
-function Header() {
+const links = [
+  { href: '#about', label: 'Про себе' },
+  { href: '#education', label: 'Освіта' },
+  { href: '#experience', label: 'Досвід' },
+  { href: '#skills', label: 'Навички' },
+  { href: '#contacts', label: 'Контакти' },
+]
+
+function Header({ name, position }) {
   return (
-    <header>
-      <h1>Копанишин Мар'яна Романівна</h1>
-      <p>Студентка спеціальності «Кібербезпека»</p>
+    <header className="border-b border-slate-700 pb-8">
+      <h1 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+        {name}
+      </h1>
+      <p className="mt-2 text-lg font-semibold text-indigo-400">{position}</p>
       <nav>
-        <ul>
-          <li><a href="#about">Про себе</a></li>
-          <li><a href="#education">Освіта</a></li>
-          <li><a href="#experience">Досвід</a></li>
-          <li><a href="#skills">Навички</a></li>
-          <li><a href="#contacts">Контакти</a></li>
+        <ul className="mt-4 flex flex-wrap gap-4 text-sm">
+          {links.map((link) => (
+            <li key={link.href}>
+              <a
+                href={link.href}
+                className="text-slate-300 hover:text-white hover:underline"
+              >
+                {link.label}
+              </a>
+            </li>
+          ))}
         </ul>
       </nav>
     </header>

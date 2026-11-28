@@ -1,16 +1,29 @@
-function Contacts() {
+import SectionTitle from './SectionTitle'
+
+function Contacts({ email, github, city }) {
   return (
     <section id="contacts">
-      <h2>Контакти</h2>
-      <p>
-        Електронна пошта:{' '}
-        <a href="mailto:kopanisinmaryanaa@gmail.com">kopanisinmaryanaa@gmail.com</a>
-      </p>
-      <p>
-        GitHub:{' '}
-        <a href="https://github.com/kopanisinmaryanaa-wq">github.com/kopanisinmaryanaa-wq</a>
-      </p>
-      <p>Місто: Львів, Україна</p>
+      <SectionTitle>Контакти</SectionTitle>
+      <div className="space-y-1 text-slate-300">
+        <p>
+          Електронна пошта:{' '}
+          <a href={`mailto:${email}`} className="text-indigo-400 hover:underline">
+            {email}
+          </a>
+        </p>
+        <p>
+          GitHub:{' '}
+          <a
+            href={github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-indigo-400 hover:underline"
+          >
+            {github.replace('https://', '')}
+          </a>
+        </p>
+        <p>Місто: {city}</p>
+      </div>
     </section>
   )
 }
